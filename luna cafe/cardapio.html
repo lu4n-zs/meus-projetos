@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cardápio - Luna Café</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Luna Café</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cardapio.html">Cardápio</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Cafés clássicos</h2>
+            <ul class="produtos">
+                <li><img src="imagens/expresso.jpg" alt="Expresso Lunar"><br>Expresso Lunar - R$4,50</li>
+                <li><img src="imagens/cappucino.jpg" alt="Cappuccino da Aurora"><br>Cappuccino da Aurora - R$7,50</li>
+                <li><img src="imagens/mochaccino.jpg" alt="Mochaccino Estelar"><br>Mochaccino Estelar - R$10,00</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Doces</h2>
+            <ul class="produtos">
+                <li><img src="imagens/brownie.jpg" alt="Brownie Cósmico"><br>Brownie Cósmico - R$8,40</li>
+                <li><img src="imagens/cheesecake.jpg" alt="Cheesecake da Lua"><br>Cheesecake da Lua - R$12,00</li>
+                <li><img src="imagens/cookie.jpg" alt="Cookie de Saturno"><br>Cookie de Saturno - R$5,00</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Salgados</h2>
+            <ul class="produtos">
+                <li><img src="imagens/croissant.jpg" alt="Croissant Lunar"><br>Croissant Lunar - R$7,50</li>
+                <li><img src="imagens/sanduiche.jpg" alt="Sanduiche Nebulosa"><br>Sanduiche Nebulosa - R$16,00</li>
+                <li><img src="imagens/tostex.jpg" alt="Tortex der Marte"><br>Tortex de Marte - R$9,00</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Combos e Promoções</h2>
+            <table>
+                <tr>
+                    <th>Combo</th>
+                    <th>Itens</th>
+                    <th>Preço</th>
+                </tr>
+                <tr>
+                    <td>Combo Lunar</td>
+                    <td>1 Café + 1 Doce</td>
+                    <td>R$15,00</td>
+                </tr>
+                <tr>
+                    <td>Combo Estelar</td>
+                    <td>1 Café + 1 Salgado</td>
+                    <td>R$16,50</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Faça seu Pedido</h2>
+            <form action="#" method="post">
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="Nome" name="Nome" required><br>
+                <label for="produto">Produto</label><br>
+                <input type="text" id="Produto" name="produto" required><br>
+                <label for="quantidade">Quantidade</label><br>
+                <input type="number" id="quantidade" name="quantidade" required><br>
+                <label for="endereco">Endereço</label><br>
+                <input type="text" id="endereco" name="endereco" required><br>
+                <label for="mensagem">Observações</label><br>
+                <textarea id="mensagem" name="mensagem"></textarea><br>
+                <button type="submit" class="button">Enviar Pedido</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Delivery</h2>
+            <p>Peça pelo WhatsApp: <a href="https://wa.me//5511900000000">(11) 9 0000-0000</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Seg-Sex 08:00–20:00 • Sáb 09:00–18:00</p>
+        <p>Siga-nos: Instagram | WhatsApp</p>
+    </footer>
+</body>
+
+</html>
